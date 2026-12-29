@@ -1,10 +1,10 @@
 const products = [
-  {id:'everyday-shirt',name:'The Everyday Shirt',detail:'Organic cotton · Chalk',price:88,category:'Clothing',badge:'Bestseller',image:'photo-1598554747436-c9293d6a588f'},
-  {id:'soft-structure-tote',name:'Soft Structure Tote',detail:'Recycled canvas · Olive',price:64,category:'Accessories',badge:'Just in',image:'photo-1590874103328-eac38a683ce7'},
-  {id:'weekend-trouser',name:'Weekend Trouser',detail:'Linen blend · Natural',price:112,category:'Clothing',badge:'',image:'photo-1506629905607-d9dd8ed4e29a'},
-  {id:'daily-knit',name:'The Daily Knit',detail:'Responsible wool · Oat',price:138,category:'Clothing',badge:'Small batch',image:'photo-1576566588028-4147f3842f27'},
-  {id:'daylight-scarf',name:'Daylight Scarf',detail:'Cotton voile · Saffron',price:42,category:'Accessories',badge:'',image:'photo-1601924994987-69e26d50dc26'},
-  {id:'easy-layer',name:'Easy Layer Tank',detail:'Organic cotton · Fig',price:58,category:'Clothing',badge:'Just in',image:'photo-1503342217505-b0a15ec3261c'}
+  {id:'oxford-shirt',name:'The Oxford Shirt',detail:'Cotton poplin · White',price:88,category:'Clothing',badge:'Bestseller',image:'photo-1598033129183-c4f50c736f10'},
+  {id:'leather-belt',name:'Everyday Leather Belt',detail:'Full-grain leather · Dark brown',price:58,category:'Accessories',badge:'Just in',image:'photo-1624222247344-550fb8b2f7da'},
+  {id:'tailored-chino',name:'The Tailored Chino',detail:'Cotton twill · Sand',price:112,category:'Clothing',badge:'',image:'photo-1624378439575-d8705ad7ae80'},
+  {id:'knit-polo',name:'Soft Knit Polo',detail:'Cotton knit · Olive',price:98,category:'Clothing',badge:'Small batch',image:'photo-1620012253295-c15a3e6e9814'},
+  {id:'everyday-blazer',name:'Everyday Blazer',detail:'Textured cotton · Charcoal',price:198,category:'Clothing',badge:'Just in',image:'photo-1617137968427-85924c800a22'},
+  {id:'weekend-overshirt',name:'Weekend Overshirt',detail:'Brushed cotton · Moss',price:128,category:'Clothing',badge:'',image:'photo-1618354691373-d851c5c3a990'}
 ];
 const grid = document.querySelector('#product-grid');
 const cart = new Map();
